@@ -47,8 +47,8 @@ def main():
     cat_parser.add_argument("-n", action = "store_true", help = "Выводит номера строк файла")
 
     stats_parser = subparsers.add_parser("stats", help = "Частоты слов")
-    stats_parser.add_argument("--input", required = True, help = "Считывает путь к входному файлу")
-    stats_parser.add_argument("--top", type = int, default = 5, help = "Топ скольки слов нужно вывести")
+    stats_parser.add_argument("--input", required = True)
+    stats_parser.add_argument("--top", type = int, default = 5)
 
     args = parser.parse_args()
 
