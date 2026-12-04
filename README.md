@@ -17,3 +17,5 @@
 ### [(Лабораторная работа №7)](https://github.com/druvin/python_labs/blob/main/src/lab_07/README.md)
 
 ### [(Лабораторная работа №8)](https://github.com/druvin/python_labs/blob/main/src/lab_08/README.md)
+
+### [(Лабораторная работа №9)](https://github.com/druvin/python_labs/blob/main/src/lab_09/README.md)
